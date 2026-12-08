@@ -4,7 +4,6 @@
 
 DriftGuard demonstrates an end-to-end workflow for a PM2.5 air-quality prediction model. It compares incoming feature distributions with a reference dataset, surfaces drift signals, and provides a controlled workflow for retraining, evaluating, promoting, and rolling back model versions.
 
-> **Important:** Data drift is a change in input feature distributions. It is not, by itself, proof that prediction quality has declined. Confirming performance degradation requires ground-truth labels.
 
 ## Project at a glance
 
